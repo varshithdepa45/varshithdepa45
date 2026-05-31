@@ -18,7 +18,7 @@ AI/ML Engineer • Full Stack Developer • Hackathon Builder
 
 🤖 Passionate about AI, Machine Learning, Full Stack Development, and Cloud Technologies
 
-🏆 Participated in 5+ Hackathons including IIITH Hackathon
+🏆 Active Hackathon Participant & Team Leader
 
 🌱 Currently Learning:
 - Data Structures & Algorithms
@@ -39,44 +39,32 @@ AI/ML Engineer • Full Stack Developer • Hackathon Builder
 ## 🛠️ Tech Stack
 
 ### Languages
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-![JavaScript](https://skillicons.dev/icons?i=javascript)
-![C](https://skillicons.dev/icons?i=c)
+![Python](https://skillicons.dev/icons?i=python,java,javascript,c)
 
 ### Frontend
-![React](https://skillicons.dev/icons?i=react)
-![NextJS](https://skillicons.dev/icons?i=nextjs)
-![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)
 
 ### Backend
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi)
 
 ### Databases
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![Firebase](https://skillicons.dev/icons?i=firebase)
+![Database](https://skillicons.dev/icons?i=mongodb,postgres,firebase)
 
 ### Tools & Cloud
-![Git](https://skillicons.dev/icons?i=git)
-![Github](https://skillicons.dev/icons?i=github)
-![Docker](https://skillicons.dev/icons?i=docker)
-![AWS](https://skillicons.dev/icons?i=aws)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,aws)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🔍 TraceNet AI
-Geo-Intelligent Lost & Found Recovery Platform using AI Matching, Fraud Detection, Firebase & OpenStreetMap.
+Geo-Intelligent Lost & Found Recovery Platform with AI Matching, Fraud Detection, and Real-Time Mapping.
 
 ### 🚚 DispatchMind AI
-ML-Powered Smart Logistics Dispatch System with Real-Time Risk Analysis and Driver Reassignment.
+ML-Powered Smart Logistics Dispatch System with Real-Time Risk Analysis and Dynamic Driver Reassignment.
 
 ### ☀️ SolarIQ AI
-AI-Powered Solar Optimization Platform using TensorFlow and OpenCV.
+AI-Powered Solar Optimization Platform using Computer Vision and Machine Learning.
 
 ---
 
@@ -96,29 +84,25 @@ AI-Powered Solar Optimization Platform using TensorFlow and OpenCV.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Activities
 
-🏅 5+ Hackathons Participated
+🏅 Participated in Multiple National-Level Hackathons
 
-🏅 IIITH Hackathon Participant
+🏅 Led Teams in Rapid-Prototyping and AI Development Challenges
 
-🏅 Team Lead in Multiple Hackathons
+🏅 Core Member of AIML Club
 
-🏅 AIML Club Core Member
+🏅 Machine Learning Student Representative
 
-🏅 ML Student Representative
-
----
-
-## 📈 Contribution Graph
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshithdepa45&theme=tokyonight"/>
+🏅 Contributor to Research & Development Projects
 
 ---
 
-## 🐍 Contribution Snake
+## 📈 GitHub Activity
 
-![snake gif](https://github.com/varshithdepa45/varshithdepa45/blob/output/github-contribution-grid-snake.svg)
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=varshithdepa45&theme=tokyonight" />
+</p>
 
 ---
 
